@@ -24,8 +24,7 @@
 
 <p align="center">$\color{#390986}{\textsf{ 𝙸 𝚔𝚒𝚗 𝚃𝚠𝚘𝚃𝚒𝚖𝚎 , 𝙵𝚢𝚘𝚍𝚘𝚛 𝙳𝚘𝚜𝚝𝚘𝚎𝚟𝚜𝚔𝚢 , 𝚂𝚞𝚗𝚗𝚢 , 𝚆𝚒𝚕𝚕𝚒𝚊𝚖 𝙹𝚊𝚖𝚎𝚜 𝙼𝚘𝚛𝚒𝚊𝚛𝚝𝚢 ,  }}$ 
 <p align="center">$\color{#390986}{\textsf{ 𝙰𝚔𝚎𝚌𝚑𝚒 𝙶𝚘𝚛𝚘 , 𝙰𝚐𝚊𝚙𝚎 , 𝚃𝚜𝚞𝚐𝚒𝚗𝚘 𝙷𝚊𝚛𝚞 , 𝙼𝚊𝚏𝚞𝚢𝚞 𝙰𝚜𝚊𝚑𝚒𝚗𝚊 ,  }}$ 
-<p align="center">$\color{#390986}{\textsf{ 𝙼𝚊𝚜𝚑𝚒𝚛𝚘 𝚏𝚛𝚘𝚖 𝙲𝚑𝚎𝚛𝚛𝚢 𝙲𝚛𝚞𝚜𝚑 , 𝚂𝚞𝚗𝚍𝚊𝚢 , 𝙷𝚊𝚗𝚗𝚒𝚋𝚊𝚕 𝙻𝚎𝚌𝚝𝚎𝚛 (𝚗𝚘𝚝 𝚜𝚞𝚛𝚎 ! 𝚖𝚒𝚐𝚑𝚝 𝚔𝚒𝚗 𝚆𝚒𝚕𝚕 𝙸'𝚖 𝚒𝚗 𝚝𝚑𝚎 𝚖𝚒𝚍𝚍𝚕𝚎 !!) ,  }}$
-<p align="center">$\color{#390986}{\textsf{ 𝙰𝚜𝚊𝚐𝚒𝚛𝚒 𝙶𝚎𝚗 , 𝙲𝚒𝚛𝚛𝚞𝚜 , 𝚆𝚊𝚗𝚍𝚎𝚛𝚎𝚛 𝚊𝚗𝚍 𝚝𝚑𝚎 𝚕𝚒𝚜𝚝 𝚐𝚘𝚎𝚜 𝚕𝚒𝚔𝚎 𝚝𝚑𝚒𝚜 . (𝙸 𝚔𝚗𝚘𝚠 𝚖𝚘𝚜𝚝 𝚘𝚏 𝚝𝚑𝚎𝚖 𝚊𝚛𝚎 𝚑𝚘𝚛𝚛𝚒𝚋𝚕𝚎 𝚔𝚒𝚗𝚜 >.<) }}$
+<p align="center">$\color{#390986}{\textsf{ 𝙼𝚊𝚜𝚑𝚒𝚛𝚘 𝚏𝚛𝚘𝚖 𝙲𝚑𝚎𝚛𝚛𝚢 𝙲𝚛𝚞𝚜𝚑 & 𝚂𝚞𝚗𝚍𝚊𝚢 }}$
 
 <p align="center">$\color{#6724d8}{\textsf{ ⠀‎   }}$
 <p align="center"><img src="https://adriansblinkiecollection.neocities.org/stamps/g1.gif" width="200">
