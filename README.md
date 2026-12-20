@@ -1,6 +1,6 @@
 <p align="center"><img src="https://i.pinimg.com/originals/f7/14/4a/f7144ad0fffa69faf061b8784e5539c9.gif"> 
 
-<p align="center">$\color{#6724d8}{\textsf{lines=First+line+of+text;Second+line+of+text}
+<p align="center">$\color{#6724d8}{\textsf{lines=First+line+of+text;Second+line+of+text}}$
 
 <p align="center">$\color{#6724d8}{\textsf{ ⠀‎   }}$
 <p align="center">$\color{#6724d8}{\textsf{ ⠀ ⠀  ⠀ ♱  ⠀ 𝔇𝔬 𝔫𝔬𝔱 𝔰𝔭𝔢𝔞𝔨 𝔱𝔬𝔬 𝔪𝔲𝔠𝔥.   ⠀♱  }}$
