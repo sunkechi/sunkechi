@@ -1,8 +1,6 @@
 <p align="center"><img src="https://i.pinimg.com/originals/f7/14/4a/f7144ad0fffa69faf061b8784e5539c9.gif"> 
 
-<p align="center">$\color{#6724d8}{\textsf{lines=♱  ⠀ 𝔇𝔬 𝔫𝔬𝔱 𝔰𝔭𝔢𝔞𝔨 𝔱𝔬𝔬 𝔪𝔲𝔠𝔥.   ⠀♱;♱  ⠀ 𝔜𝔬𝔲 𝔪𝔦𝔤𝔥𝔱 𝔞𝔠𝔠𝔦𝔡𝔢𝔫𝔱𝔞𝔩𝔩𝔶 𝔯𝔢𝔳𝔢𝔞𝔩 𝔶𝔬𝔲𝔯 𝔣𝔢𝔞𝔯. ⠀ ⠀♱}}$
-
-<p align="center">$\color{#6724d8}{\textsf{ ⠀‎   }}$
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Cloister+Black&size=25&pause=1000&color=6724D8&width=435&lines=Do+not+speak+too+much,You+might+accidentally+reveal+your+fear.)](https://git.io/typing-svg)
 <p align="center">$\color{#6724d8}{\textsf{ ⠀ ⠀  ⠀ ♱  ⠀ 𝔇𝔬 𝔫𝔬𝔱 𝔰𝔭𝔢𝔞𝔨 𝔱𝔬𝔬 𝔪𝔲𝔠𝔥.   ⠀♱  }}$
 <p align="center">$\color{#6724d8}{\textsf{ ⠀ ⠀ ⠀  ♱  ⠀ 𝔜𝔬𝔲 𝔪𝔦𝔤𝔥𝔱 𝔞𝔠𝔠𝔦𝔡𝔢𝔫𝔱𝔞𝔩𝔩𝔶 𝔯𝔢𝔳𝔢𝔞𝔩 𝔶𝔬𝔲𝔯 𝔣𝔢𝔞𝔯. ⠀ ⠀♱  }}$
 <p align="center">$\color{#6724d8}{\textsf{ ⠀‎   }}$
