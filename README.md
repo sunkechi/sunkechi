@@ -1,10 +1,5 @@
 <p align="center"><img src="https://i.pinimg.com/originals/f7/14/4a/f7144ad0fffa69faf061b8784e5539c9.gif"> 
-  
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2000&pause=2000&color=#6724d8C&center=true&vCenter=true&width=435&lines=Do+not+speak%27+too%2C+much.;You%2C+might+accidentally+reveal+your%3F+fear" alt="Typing SVG" />
-  </a>
-</p>
+<p align="center">$\color{#6724d8}{\textsf{ ⠀‎   }}$
 <p align="center">$\color{#6724d8}{\textsf{ ⠀ ⠀  ⠀ ♱  ⠀ 𝔇𝔬 𝔫𝔬𝔱 𝔰𝔭𝔢𝔞𝔨 𝔱𝔬𝔬 𝔪𝔲𝔠𝔥.   ⠀♱  }}$
 <p align="center">$\color{#6724d8}{\textsf{ ⠀ ⠀ ⠀  ♱  ⠀ 𝔜𝔬𝔲 𝔪𝔦𝔤𝔥𝔱 𝔞𝔠𝔠𝔦𝔡𝔢𝔫𝔱𝔞𝔩𝔩𝔶 𝔯𝔢𝔳𝔢𝔞𝔩 𝔶𝔬𝔲𝔯 𝔣𝔢𝔞𝔯. ⠀ ⠀♱  }}$
 <p align="center">$\color{#6724d8}{\textsf{ ⠀‎   }}$
