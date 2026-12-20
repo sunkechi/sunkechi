@@ -3,7 +3,6 @@
 <p align="center">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2000&pause=2000&color=#6724d8C&center=true&vCenter=true&width=435&lines=Do+not+speak%27+too%2C+much.;You%2C+might+accidentally+reveal+your%3F+fear" alt="Typing SVG" />
-
   </a>
 </p>
 <p align="center">$\color{#6724d8}{\textsf{ ⠀ ⠀  ⠀ ♱  ⠀ 𝔇𝔬 𝔫𝔬𝔱 𝔰𝔭𝔢𝔞𝔨 𝔱𝔬𝔬 𝔪𝔲𝔠𝔥.   ⠀♱  }}$
